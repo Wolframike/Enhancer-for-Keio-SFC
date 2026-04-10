@@ -1,0 +1,235 @@
+/* ================================================================
+   Enhancer for Keio SFC — Academic Progress Tracker Styles
+   gacad.keio.jp
+   ================================================================ */
+
+/* ── Main Panel ────────────────────────────────── */
+#eksfc-progress {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 370px;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  font-size: 13px;
+  color: #1e293b;
+  z-index: 99999;
+  line-height: 1.5;
+}
+
+#eksfc-progress::-webkit-scrollbar { width: 5px; }
+#eksfc-progress::-webkit-scrollbar-track { background: transparent; }
+#eksfc-progress::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+#eksfc-progress::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* ── Header ───────────────────────────────────── */
+.eksfc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 10px;
+}
+.eksfc-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.eksfc-logo { border-radius: 4px; flex-shrink: 0; }
+.eksfc-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #94a3b8;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: all 0.15s;
+  line-height: 1;
+}
+.eksfc-close:hover { background: #f1f5f9; color: #475569; }
+
+/* ── Faculty line ─────────────────────────────── */
+.eksfc-faculty {
+  padding: 0 16px 12px;
+  font-size: 11px;
+  color: #64748b;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* ── Summary Stats ────────────────────────────── */
+.eksfc-summary {
+  display: flex;
+  gap: 6px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+.eksfc-stat {
+  flex: 1;
+  text-align: center;
+  padding: 8px 4px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+.eksfc-stat-kiban { background: #eff6ff; }
+.eksfc-stat-sentan { background: #f0fdf4; }
+.eksfc-stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+}
+.eksfc-stat-kiban .eksfc-stat-value { color: #2563eb; }
+.eksfc-stat-sentan .eksfc-stat-value { color: #16a34a; }
+.eksfc-stat-req {
+  font-size: 12px;
+  font-weight: 500;
+  color: #94a3b8;
+}
+.eksfc-stat-label {
+  font-size: 10px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+/* ── Sections ─────────────────────────────────── */
+.eksfc-section {
+  margin: 8px 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+.eksfc-section-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 10px;
+  background: #f8fafc;
+  cursor: default;
+}
+.eksfc-section-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.eksfc-met .eksfc-section-icon {
+  background: #dcfce7;
+  color: #16a34a;
+}
+.eksfc-unmet .eksfc-section-icon {
+  background: #fef3c7;
+  color: #d97706;
+}
+.eksfc-section-title {
+  font-weight: 600;
+  font-size: 13px;
+  flex: 1;
+}
+.eksfc-section-status {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+.eksfc-met .eksfc-section-status {
+  background: #dcfce7;
+  color: #16a34a;
+}
+.eksfc-unmet .eksfc-section-status {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* ── Section Body ─────────────────────────────── */
+.eksfc-section-body {
+  padding: 8px 10px 10px;
+}
+
+/* ── Requirement Row ──────────────────────────── */
+.eksfc-req {
+  margin-bottom: 8px;
+}
+.eksfc-req:last-child { margin-bottom: 0; }
+
+.eksfc-req-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 3px;
+}
+.eksfc-req-label {
+  font-size: 11px;
+  color: #475569;
+}
+.eksfc-req-nums {
+  font-size: 11px;
+  color: #64748b;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+.eksfc-req-detail {
+  font-size: 10px;
+  color: #94a3b8;
+}
+.eksfc-req-bar-wrap {
+  width: 100%;
+  height: 5px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.eksfc-req-bar {
+  height: 100%;
+  border-radius: 3px;
+  background: #f59e0b;
+  transition: width 0.4s ease;
+}
+.eksfc-req-met .eksfc-req-bar {
+  background: #22c55e;
+}
+
+/* ── Footer ───────────────────────────────────── */
+.eksfc-footer {
+  padding: 8px 16px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 10px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+/* ── Reopen Button ────────────────────────────── */
+#eksfc-reopen {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
+  transition: all 0.2s;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#eksfc-reopen:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.45);
+}

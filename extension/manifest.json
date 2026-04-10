@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Enhancer for Keio SFC",
+  "version": "1.3.0",
+  "description": "Improves the UI/UX of Keio SFC web tools — syllabus timetable grid, dark mode, academic progress tracker, and more.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://gslbs.keio.jp/*", "https://gacad.keio.jp/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://gslbs.keio.jp/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://gacad.keio.jp/*"],
+      "js": ["grades.js"],
+      "css": ["grades.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

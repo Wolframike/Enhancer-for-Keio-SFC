@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Nib + conical section, no barrel — zoomed in on just the writing end -->
+  <rect width="128" height="128" rx="28" fill="#0f172a"/>
+  <g transform="translate(64,64) rotate(-45)">
+    <!-- nib -->
+    <path d="M0,-40 L-13,-6 L-13,6 L13,6 L13,-6 Z" fill="#e2e8f0"/>
+    <line x1="0" y1="-40" x2="0" y2="-2" stroke="#0f172a" stroke-width="2"/>
+    <circle cx="0" cy="-4" r="2.5" fill="#0f172a"/>
+    <!-- conical section tapering outward -->
+    <path d="M-13,6 L-16,24 L16,24 L13,6 Z" fill="#94a3b8"/>
+    <!-- two grip rings -->
+    <line x1="-14" y1="12" x2="14" y2="12" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="-15" y1="18" x2="15" y2="18" stroke="#64748b" stroke-width="1.5"/>
+  </g>
+  <line x1="100" y1="20" x2="100" y2="40" stroke="#14b8a6" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="90" y1="30" x2="110" y2="30" stroke="#14b8a6" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
